@@ -1,5 +1,5 @@
 {% set name = "udsoncan" %}
-{% set version = "1.25.1" %}
+{% set version = "1.26.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/udsoncan-{{ version }}.tar.gz
-  sha256: 2a234948d5f0b3e082b9678b7af96922786afba831a7fe369bee15e7ccd06498
+  sha256: c91735ecf040bcc06680635ff39899e1bf3193f9d87540a59c8642c36ef74122
 
 build:
   noarch: python
